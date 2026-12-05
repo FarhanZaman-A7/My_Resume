@@ -60,8 +60,8 @@ export const profile = {
       "I'm always interested in connecting with people who enjoy building, learning, and exploring technology.",
   },
   social: {
-    email: 'farhandaddy948@gmail.com',
-    github: 'https://github.com/farhandaddy948-arch',
+    email: 'farhan.za.dev@gmail.com',
+    github: 'https://github.com/FarhanZaman-A7',
     linkedin: 'https://www.linkedin.com/in/farhanzamanaurko',
     facebook: 'https://www.facebook.com/farhanzaman.aurko.5',
     instagram: '',
